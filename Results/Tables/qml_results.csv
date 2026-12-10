@@ -1,0 +1,9 @@
+task,model,n,accuracy,balanced_accuracy,permutation_p,chance_95th_pct
+A: chemistry (MA vs MI),Quantum-kernel SVM,22,0.7727,0.5,0.8623,0.5
+A: chemistry (MA vs MI),Classical RBF SVM,22,0.6818,0.4412,0.996,0.5
+A: chemistry (MA vs MI),Logistic regression,22,0.7727,0.5706,0.0499,0.5412
+A: chemistry (MA vs MI),Majority class,22,0.7727,0.5,,
+B: chain length (5 vs 25 kDa),Quantum-kernel SVM,22,0.6364,0.6364,0.1497,0.6818
+B: chain length (5 vs 25 kDa),Classical RBF SVM,22,0.6364,0.6364,0.1717,0.7273
+B: chain length (5 vs 25 kDa),Logistic regression,22,0.8182,0.8182,0.004,0.6818
+B: chain length (5 vs 25 kDa),Majority class,22,0.0,0.0,,

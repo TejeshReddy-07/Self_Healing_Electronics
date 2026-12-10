@@ -1,0 +1,65 @@
+comparison,region,integrated_abs_difference,net_difference
+MA5 network: 30 d - 0 d,O-H/N-H stretch 3100-3500,2.5378,-2.5378
+MA5 network: 30 d - 0 d,C-H stretch 2800-3000,1.3274,-1.3274
+MA5 network: 30 d - 0 d,S-H stretch 2500-2600,0.4016,-0.4016
+MA5 network: 30 d - 0 d,C=O stretch 1650-1820,5.3554,-5.3554
+MA5 network: 30 d - 0 d,N-H bend / C=C 1500-1650,0.6657,-0.6657
+MA5 network: 30 d - 0 d,Si-CH3 deformation 1240-1280,1.1319,-1.1319
+MA5 network: 30 d - 0 d,Si-O-Si stretch 980-1130,3.9428,-2.4594
+MA5 network: 30 d - 0 d,Si-C / CH3 rock 750-850,4.3901,1.9392
+MI5 network: 30 d - 0 d,O-H/N-H stretch 3100-3500,1.6431,1.6431
+MI5 network: 30 d - 0 d,C-H stretch 2800-3000,0.8942,0.8942
+MI5 network: 30 d - 0 d,S-H stretch 2500-2600,0.3931,0.3931
+MI5 network: 30 d - 0 d,C=O stretch 1650-1820,1.007,1.007
+MI5 network: 30 d - 0 d,N-H bend / C=C 1500-1650,0.6908,0.6908
+MI5 network: 30 d - 0 d,Si-CH3 deformation 1240-1280,0.2012,0.1984
+MI5 network: 30 d - 0 d,Si-O-Si stretch 980-1130,0.8634,0.3759
+MI5 network: 30 d - 0 d,Si-C / CH3 rock 750-850,0.8722,-0.3533
+Networks (0 d): MA5 - MI5,O-H/N-H stretch 3100-3500,3.8964,3.8964
+Networks (0 d): MA5 - MI5,C-H stretch 2800-3000,2.7864,2.7864
+Networks (0 d): MA5 - MI5,S-H stretch 2500-2600,1.0661,1.0661
+Networks (0 d): MA5 - MI5,C=O stretch 1650-1820,11.2541,11.2541
+Networks (0 d): MA5 - MI5,N-H bend / C=C 1500-1650,2.59,2.59
+Networks (0 d): MA5 - MI5,Si-CH3 deformation 1240-1280,2.5052,2.5052
+Networks (0 d): MA5 - MI5,Si-O-Si stretch 980-1130,10.3512,8.6847
+Networks (0 d): MA5 - MI5,Si-C / CH3 rock 750-850,8.4023,0.2282
+Prepolymers: MA5 - MI5,O-H/N-H stretch 3100-3500,1.849,-1.8057
+Prepolymers: MA5 - MI5,C-H stretch 2800-3000,1.2644,-1.2644
+Prepolymers: MA5 - MI5,S-H stretch 2500-2600,0.3672,-0.3672
+Prepolymers: MA5 - MI5,C=O stretch 1650-1820,2.8708,-2.8708
+Prepolymers: MA5 - MI5,N-H bend / C=C 1500-1650,6.0504,6.05
+Prepolymers: MA5 - MI5,Si-CH3 deformation 1240-1280,0.3013,-0.1025
+Prepolymers: MA5 - MI5,Si-O-Si stretch 980-1130,2.9033,-2.8122
+Prepolymers: MA5 - MI5,Si-C / CH3 rock 750-850,3.9907,-3.8661
+MA5: network - prepolymer,O-H/N-H stretch 3100-3500,2.9516,2.9516
+MA5: network - prepolymer,C-H stretch 2800-3000,2.1704,2.1704
+MA5: network - prepolymer,S-H stretch 2500-2600,0.7885,0.7885
+MA5: network - prepolymer,C=O stretch 1650-1820,13.5171,13.5171
+MA5: network - prepolymer,N-H bend / C=C 1500-1650,3.8872,-2.8167
+MA5: network - prepolymer,Si-CH3 deformation 1240-1280,2.7558,2.7558
+MA5: network - prepolymer,Si-O-Si stretch 980-1130,11.9899,11.8679
+MA5: network - prepolymer,Si-C / CH3 rock 750-850,7.5821,2.1652
+MI5: network - prepolymer,O-H/N-H stretch 3100-3500,2.7504,-2.7504
+MI5: network - prepolymer,C-H stretch 2800-3000,1.8804,-1.8804
+MI5: network - prepolymer,S-H stretch 2500-2600,0.6448,-0.6448
+MI5: network - prepolymer,C=O stretch 1650-1820,2.4296,-0.6078
+MI5: network - prepolymer,N-H bend / C=C 1500-1650,0.6691,0.6433
+MI5: network - prepolymer,Si-CH3 deformation 1240-1280,0.1902,0.1481
+MI5: network - prepolymer,Si-O-Si stretch 980-1130,1.6609,0.371
+MI5: network - prepolymer,Si-C / CH3 rock 750-850,2.4911,-1.929
+MA5 prepolymer - APDMS,O-H/N-H stretch 3100-3500,0.9553,0.786
+MA5 prepolymer - APDMS,C-H stretch 2800-3000,0.4853,0.0683
+MA5 prepolymer - APDMS,S-H stretch 2500-2600,0.1908,-0.1908
+MA5 prepolymer - APDMS,C=O stretch 1650-1820,1.2022,0.0678
+MA5 prepolymer - APDMS,N-H bend / C=C 1500-1650,5.8072,5.8072
+MA5 prepolymer - APDMS,Si-CH3 deformation 1240-1280,0.2353,-0.1847
+MA5 prepolymer - APDMS,Si-O-Si stretch 980-1130,8.1362,6.6121
+MA5 prepolymer - APDMS,Si-C / CH3 rock 750-850,21.6452,21.5954
+MI5 prepolymer - APDMS,O-H/N-H stretch 3100-3500,2.5917,2.5917
+MI5 prepolymer - APDMS,C-H stretch 2800-3000,1.4841,1.3328
+MI5 prepolymer - APDMS,S-H stretch 2500-2600,0.1764,0.1764
+MI5 prepolymer - APDMS,C=O stretch 1650-1820,2.9389,2.9386
+MI5 prepolymer - APDMS,N-H bend / C=C 1500-1650,0.2596,-0.2428
+MI5 prepolymer - APDMS,Si-CH3 deformation 1240-1280,0.2558,-0.0821
+MI5 prepolymer - APDMS,Si-O-Si stretch 980-1130,10.6614,9.4243
+MI5 prepolymer - APDMS,Si-C / CH3 rock 750-850,25.4978,25.4615

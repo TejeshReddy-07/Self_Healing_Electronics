@@ -1,0 +1,2 @@
+status,reason,note
+not run,no measured data file at Dataset/Electrical_Healing/electrical_healing_measurements.csv,No electrical measurements on damaged or healed specimens exist in the dataset. Nothing was simulated or estimated in Results/.

@@ -1,0 +1,48 @@
+figure,source
+Figures/elec_01_permittivity_vs_frequency_20C.png,Dataset/Processed/bds/*.csv; Dataset/Processed/ebd/ebd_long.csv; Tables/ebd_weibull.csv
+Figures/elec_02_tan_delta_vs_frequency_20C.png,Dataset/Processed/bds/*.csv; Dataset/Processed/ebd/ebd_long.csv; Tables/ebd_weibull.csv
+Figures/elec_03_ac_conductivity_vs_frequency_20C.png,Dataset/Processed/bds/*.csv; Dataset/Processed/ebd/ebd_long.csv; Tables/ebd_weibull.csv
+Figures/elec_04_permittivity_vs_temperature_1Hz.png,Dataset/Processed/bds/*.csv; Dataset/Processed/ebd/ebd_long.csv; Tables/ebd_weibull.csv
+Figures/elec_05_permittivity_vs_temperature_1kHz.png,Dataset/Processed/bds/*.csv; Dataset/Processed/ebd/ebd_long.csv; Tables/ebd_weibull.csv
+Figures/elec_06_ebd_weibull_plot.png,Dataset/Processed/bds/*.csv; Dataset/Processed/ebd/ebd_long.csv; Tables/ebd_weibull.csv
+Figures/elec_07_ebd_distribution.png,Dataset/Processed/bds/*.csv; Dataset/Processed/ebd/ebd_long.csv; Tables/ebd_weibull.csv
+Figures/ftir_01_raw_transmittance_all.png,Dataset/Processed/ftir/normalised_spectra.csv; Tables/ftir_*.csv
+Figures/ftir_02_precursor_prepolymers.png,Dataset/Processed/ftir/normalised_spectra.csv; Tables/ftir_*.csv
+Figures/ftir_03_MA5_vs_MI5_networks.png,Dataset/Processed/ftir/normalised_spectra.csv; Tables/ftir_*.csv
+Figures/ftir_04_carbonyl_region_prepolymer_vs_network.png,Dataset/Processed/ftir/normalised_spectra.csv; Tables/ftir_*.csv
+Figures/ftir_05_carbonyl_region_ageing.png,Dataset/Processed/ftir/normalised_spectra.csv; Tables/ftir_*.csv
+Figures/ftir_06_difference_spectra.png,Dataset/Processed/ftir/normalised_spectra.csv; Tables/ftir_*.csv
+Figures/mech_01_individual_curves.png,Dataset/Processed/mechanical/*.csv; Tables/mechanical_results_per_specimen.csv
+Figures/mech_02_MA_vs_MI_pristine_overlay.png,Dataset/Processed/mechanical/*.csv; Tables/mechanical_results_per_specimen.csv
+Figures/mech_03_healing_conditions.png,Dataset/Processed/mechanical/*.csv; Tables/mechanical_results_per_specimen.csv
+Figures/mechanical_individual/MA25_healed_1h_75C_2023_12_13_1h75csh.png,per-specimen curve
+Figures/mechanical_individual/MA25_healed_24h_RT_2024_01_16_sh24hrt.png,per-specimen curve
+Figures/mechanical_individual/MA25_pristine_2024_01_13_s1.png,per-specimen curve
+Figures/mechanical_individual/MA25_pristine_2024_01_13_s1_2nd_export.png,per-specimen curve
+Figures/mechanical_individual/MA25_pristine_2024_01_13_s2.png,per-specimen curve
+Figures/mechanical_individual/MA25_pristine_2024_01_13_s3.png,per-specimen curve
+Figures/mechanical_individual/MA25_pristine_2024_01_16_s1.png,per-specimen curve
+Figures/mechanical_individual/MA25_unconfirmed_heat120C15min_2024_01_16_heat120c15min.png,per-specimen curve
+Figures/mechanical_individual/MA5_healed_1h_75C_2023_12_13_1h75csh.png,per-specimen curve
+Figures/mechanical_individual/MA5_healed_24h_RT_2024_01_16_sh24hrt.png,per-specimen curve
+Figures/mechanical_individual/MA5_pristine_2023_12_04_s1.png,per-specimen curve
+Figures/mechanical_individual/MA5_pristine_2023_12_04_unnumbered.png,per-specimen curve
+Figures/mechanical_individual/MA5_pristine_2023_12_13_unnumbered.png,per-specimen curve
+Figures/mechanical_individual/MA5_pristine_2024_01_13_s1.png,per-specimen curve
+Figures/mechanical_individual/MA5_pristine_2024_01_16_s2.png,per-specimen curve
+Figures/mechanical_individual/MA5_pristine_2024_01_16_s3.png,per-specimen curve
+Figures/mechanical_individual/MA5_unconfirmed_shwb_2023_12_04_shwb.png,per-specimen curve
+Figures/mechanical_individual/MI25_pristine_2023_12_06_s1.png,per-specimen curve
+Figures/mechanical_individual/MI25_pristine_2023_12_06_s2.png,per-specimen curve
+Figures/mechanical_individual/MI25_pristine_2023_12_06_s4.png,per-specimen curve
+Figures/mechanical_individual/MI5_pristine_2023_12_06_s1.png,per-specimen curve
+Figures/mechanical_individual/MI5_pristine_2023_12_06_s2.png,per-specimen curve
+Figures/qel_04_feature_map_circuit.png,per-specimen curve
+Figures/qml_01_model_comparison.png,per-specimen curve
+Figures/qml_02_quantum_kernel.png,per-specimen curve
+Figures/qml_03_feature_map_circuit.png,per-specimen curve
+Figures/stat_01_mechanical_parameters_by_material.png,Tables/stats_*.csv; Tables/healing_efficiency.csv
+Figures/stat_02_healing_ratios.png,Tables/stats_*.csv; Tables/healing_efficiency.csv
+Figures/stat_03_spearman_correlation.png,Tables/stats_*.csv; Tables/healing_efficiency.csv
+Figures/stat_04_outlier_screening_max_stress.png,Tables/stats_*.csv; Tables/healing_efficiency.csv
+Figures/stat_05_MA5_test_date_effect.png,Tables/stats_*.csv; Tables/healing_efficiency.csv

@@ -1,0 +1,8 @@
+sample,carbonyl_max_cm1,carbonyl_height_rel_SiCH3,carbonyl_area_rel
+APDMS,1653.7,0.0123,1.193
+MA5_prepolymer,1709.1,0.0413,1.299
+MI5_prepolymer,1714.0,0.0799,4.131
+MA5_network_0d,1734.2,0.2832,14.778
+MA5_network_30d,1735.2,0.1577,9.422
+MI5_network_0d,1711.5,0.0455,3.612
+MI5_network_30d,1738.5,0.0547,4.534

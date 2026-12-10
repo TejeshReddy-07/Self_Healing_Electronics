@@ -1,0 +1,177 @@
+task,model,sample_id,true,predicted
+A: chemistry (MA vs MI),Quantum-kernel SVM,MA5_unconfirmed_shwb_2023_12_04_shwb,MA,MA
+A: chemistry (MA vs MI),Quantum-kernel SVM,MA5_pristine_2023_12_04_s1,MA,MA
+A: chemistry (MA vs MI),Quantum-kernel SVM,MA5_pristine_2023_12_04_unnumbered,MA,MA
+A: chemistry (MA vs MI),Quantum-kernel SVM,MA5_pristine_2024_01_13_s1,MA,MA
+A: chemistry (MA vs MI),Quantum-kernel SVM,MA5_pristine_2023_12_13_unnumbered,MA,MA
+A: chemistry (MA vs MI),Quantum-kernel SVM,MA5_pristine_2024_01_16_s2,MA,MA
+A: chemistry (MA vs MI),Quantum-kernel SVM,MA5_pristine_2024_01_16_s3,MA,MA
+A: chemistry (MA vs MI),Quantum-kernel SVM,MA5_healed_24h_RT_2024_01_16_sh24hrt,MA,MA
+A: chemistry (MA vs MI),Quantum-kernel SVM,MA5_healed_1h_75C_2023_12_13_1h75csh,MA,MA
+A: chemistry (MA vs MI),Quantum-kernel SVM,MA25_pristine_2024_01_13_s1,MA,MA
+A: chemistry (MA vs MI),Quantum-kernel SVM,MA25_pristine_2024_01_13_s1_2nd_export,MA,MA
+A: chemistry (MA vs MI),Quantum-kernel SVM,MA25_pristine_2024_01_13_s2,MA,MA
+A: chemistry (MA vs MI),Quantum-kernel SVM,MA25_pristine_2024_01_13_s3,MA,MA
+A: chemistry (MA vs MI),Quantum-kernel SVM,MA25_pristine_2024_01_16_s1,MA,MA
+A: chemistry (MA vs MI),Quantum-kernel SVM,MA25_healed_24h_RT_2024_01_16_sh24hrt,MA,MA
+A: chemistry (MA vs MI),Quantum-kernel SVM,MA25_healed_1h_75C_2023_12_13_1h75csh,MA,MA
+A: chemistry (MA vs MI),Quantum-kernel SVM,MA25_unconfirmed_heat120C15min_2024_01_16_heat120c15min,MA,MA
+A: chemistry (MA vs MI),Quantum-kernel SVM,MI5_pristine_2023_12_06_s1,MI,MA
+A: chemistry (MA vs MI),Quantum-kernel SVM,MI5_pristine_2023_12_06_s2,MI,MA
+A: chemistry (MA vs MI),Quantum-kernel SVM,MI25_pristine_2023_12_06_s1,MI,MA
+A: chemistry (MA vs MI),Quantum-kernel SVM,MI25_pristine_2023_12_06_s2,MI,MA
+A: chemistry (MA vs MI),Quantum-kernel SVM,MI25_pristine_2023_12_06_s4,MI,MA
+A: chemistry (MA vs MI),Classical RBF SVM,MA5_unconfirmed_shwb_2023_12_04_shwb,MA,MA
+A: chemistry (MA vs MI),Classical RBF SVM,MA5_pristine_2023_12_04_s1,MA,MA
+A: chemistry (MA vs MI),Classical RBF SVM,MA5_pristine_2023_12_04_unnumbered,MA,MA
+A: chemistry (MA vs MI),Classical RBF SVM,MA5_pristine_2024_01_13_s1,MA,MA
+A: chemistry (MA vs MI),Classical RBF SVM,MA5_pristine_2023_12_13_unnumbered,MA,MI
+A: chemistry (MA vs MI),Classical RBF SVM,MA5_pristine_2024_01_16_s2,MA,MA
+A: chemistry (MA vs MI),Classical RBF SVM,MA5_pristine_2024_01_16_s3,MA,MA
+A: chemistry (MA vs MI),Classical RBF SVM,MA5_healed_24h_RT_2024_01_16_sh24hrt,MA,MA
+A: chemistry (MA vs MI),Classical RBF SVM,MA5_healed_1h_75C_2023_12_13_1h75csh,MA,MI
+A: chemistry (MA vs MI),Classical RBF SVM,MA25_pristine_2024_01_13_s1,MA,MA
+A: chemistry (MA vs MI),Classical RBF SVM,MA25_pristine_2024_01_13_s1_2nd_export,MA,MA
+A: chemistry (MA vs MI),Classical RBF SVM,MA25_pristine_2024_01_13_s2,MA,MA
+A: chemistry (MA vs MI),Classical RBF SVM,MA25_pristine_2024_01_13_s3,MA,MA
+A: chemistry (MA vs MI),Classical RBF SVM,MA25_pristine_2024_01_16_s1,MA,MA
+A: chemistry (MA vs MI),Classical RBF SVM,MA25_healed_24h_RT_2024_01_16_sh24hrt,MA,MA
+A: chemistry (MA vs MI),Classical RBF SVM,MA25_healed_1h_75C_2023_12_13_1h75csh,MA,MA
+A: chemistry (MA vs MI),Classical RBF SVM,MA25_unconfirmed_heat120C15min_2024_01_16_heat120c15min,MA,MA
+A: chemistry (MA vs MI),Classical RBF SVM,MI5_pristine_2023_12_06_s1,MI,MA
+A: chemistry (MA vs MI),Classical RBF SVM,MI5_pristine_2023_12_06_s2,MI,MA
+A: chemistry (MA vs MI),Classical RBF SVM,MI25_pristine_2023_12_06_s1,MI,MA
+A: chemistry (MA vs MI),Classical RBF SVM,MI25_pristine_2023_12_06_s2,MI,MA
+A: chemistry (MA vs MI),Classical RBF SVM,MI25_pristine_2023_12_06_s4,MI,MA
+A: chemistry (MA vs MI),Logistic regression,MA5_unconfirmed_shwb_2023_12_04_shwb,MA,MA
+A: chemistry (MA vs MI),Logistic regression,MA5_pristine_2023_12_04_s1,MA,MA
+A: chemistry (MA vs MI),Logistic regression,MA5_pristine_2023_12_04_unnumbered,MA,MA
+A: chemistry (MA vs MI),Logistic regression,MA5_pristine_2024_01_13_s1,MA,MA
+A: chemistry (MA vs MI),Logistic regression,MA5_pristine_2023_12_13_unnumbered,MA,MI
+A: chemistry (MA vs MI),Logistic regression,MA5_pristine_2024_01_16_s2,MA,MA
+A: chemistry (MA vs MI),Logistic regression,MA5_pristine_2024_01_16_s3,MA,MA
+A: chemistry (MA vs MI),Logistic regression,MA5_healed_24h_RT_2024_01_16_sh24hrt,MA,MA
+A: chemistry (MA vs MI),Logistic regression,MA5_healed_1h_75C_2023_12_13_1h75csh,MA,MA
+A: chemistry (MA vs MI),Logistic regression,MA25_pristine_2024_01_13_s1,MA,MA
+A: chemistry (MA vs MI),Logistic regression,MA25_pristine_2024_01_13_s1_2nd_export,MA,MA
+A: chemistry (MA vs MI),Logistic regression,MA25_pristine_2024_01_13_s2,MA,MA
+A: chemistry (MA vs MI),Logistic regression,MA25_pristine_2024_01_13_s3,MA,MA
+A: chemistry (MA vs MI),Logistic regression,MA25_pristine_2024_01_16_s1,MA,MA
+A: chemistry (MA vs MI),Logistic regression,MA25_healed_24h_RT_2024_01_16_sh24hrt,MA,MA
+A: chemistry (MA vs MI),Logistic regression,MA25_healed_1h_75C_2023_12_13_1h75csh,MA,MA
+A: chemistry (MA vs MI),Logistic regression,MA25_unconfirmed_heat120C15min_2024_01_16_heat120c15min,MA,MA
+A: chemistry (MA vs MI),Logistic regression,MI5_pristine_2023_12_06_s1,MI,MA
+A: chemistry (MA vs MI),Logistic regression,MI5_pristine_2023_12_06_s2,MI,MI
+A: chemistry (MA vs MI),Logistic regression,MI25_pristine_2023_12_06_s1,MI,MA
+A: chemistry (MA vs MI),Logistic regression,MI25_pristine_2023_12_06_s2,MI,MA
+A: chemistry (MA vs MI),Logistic regression,MI25_pristine_2023_12_06_s4,MI,MA
+A: chemistry (MA vs MI),Majority class,MA5_unconfirmed_shwb_2023_12_04_shwb,MA,MA
+A: chemistry (MA vs MI),Majority class,MA5_pristine_2023_12_04_s1,MA,MA
+A: chemistry (MA vs MI),Majority class,MA5_pristine_2023_12_04_unnumbered,MA,MA
+A: chemistry (MA vs MI),Majority class,MA5_pristine_2024_01_13_s1,MA,MA
+A: chemistry (MA vs MI),Majority class,MA5_pristine_2023_12_13_unnumbered,MA,MA
+A: chemistry (MA vs MI),Majority class,MA5_pristine_2024_01_16_s2,MA,MA
+A: chemistry (MA vs MI),Majority class,MA5_pristine_2024_01_16_s3,MA,MA
+A: chemistry (MA vs MI),Majority class,MA5_healed_24h_RT_2024_01_16_sh24hrt,MA,MA
+A: chemistry (MA vs MI),Majority class,MA5_healed_1h_75C_2023_12_13_1h75csh,MA,MA
+A: chemistry (MA vs MI),Majority class,MA25_pristine_2024_01_13_s1,MA,MA
+A: chemistry (MA vs MI),Majority class,MA25_pristine_2024_01_13_s1_2nd_export,MA,MA
+A: chemistry (MA vs MI),Majority class,MA25_pristine_2024_01_13_s2,MA,MA
+A: chemistry (MA vs MI),Majority class,MA25_pristine_2024_01_13_s3,MA,MA
+A: chemistry (MA vs MI),Majority class,MA25_pristine_2024_01_16_s1,MA,MA
+A: chemistry (MA vs MI),Majority class,MA25_healed_24h_RT_2024_01_16_sh24hrt,MA,MA
+A: chemistry (MA vs MI),Majority class,MA25_healed_1h_75C_2023_12_13_1h75csh,MA,MA
+A: chemistry (MA vs MI),Majority class,MA25_unconfirmed_heat120C15min_2024_01_16_heat120c15min,MA,MA
+A: chemistry (MA vs MI),Majority class,MI5_pristine_2023_12_06_s1,MI,MA
+A: chemistry (MA vs MI),Majority class,MI5_pristine_2023_12_06_s2,MI,MA
+A: chemistry (MA vs MI),Majority class,MI25_pristine_2023_12_06_s1,MI,MA
+A: chemistry (MA vs MI),Majority class,MI25_pristine_2023_12_06_s2,MI,MA
+A: chemistry (MA vs MI),Majority class,MI25_pristine_2023_12_06_s4,MI,MA
+B: chain length (5 vs 25 kDa),Quantum-kernel SVM,MA5_unconfirmed_shwb_2023_12_04_shwb,5,5
+B: chain length (5 vs 25 kDa),Quantum-kernel SVM,MA5_pristine_2023_12_04_s1,5,5
+B: chain length (5 vs 25 kDa),Quantum-kernel SVM,MA5_pristine_2023_12_04_unnumbered,5,5
+B: chain length (5 vs 25 kDa),Quantum-kernel SVM,MA5_pristine_2024_01_13_s1,5,25
+B: chain length (5 vs 25 kDa),Quantum-kernel SVM,MA5_pristine_2023_12_13_unnumbered,5,25
+B: chain length (5 vs 25 kDa),Quantum-kernel SVM,MA5_pristine_2024_01_16_s2,5,5
+B: chain length (5 vs 25 kDa),Quantum-kernel SVM,MA5_pristine_2024_01_16_s3,5,5
+B: chain length (5 vs 25 kDa),Quantum-kernel SVM,MA5_healed_24h_RT_2024_01_16_sh24hrt,5,5
+B: chain length (5 vs 25 kDa),Quantum-kernel SVM,MA5_healed_1h_75C_2023_12_13_1h75csh,5,25
+B: chain length (5 vs 25 kDa),Quantum-kernel SVM,MA25_pristine_2024_01_13_s1,25,25
+B: chain length (5 vs 25 kDa),Quantum-kernel SVM,MA25_pristine_2024_01_13_s1_2nd_export,25,25
+B: chain length (5 vs 25 kDa),Quantum-kernel SVM,MA25_pristine_2024_01_13_s2,25,25
+B: chain length (5 vs 25 kDa),Quantum-kernel SVM,MA25_pristine_2024_01_13_s3,25,25
+B: chain length (5 vs 25 kDa),Quantum-kernel SVM,MA25_pristine_2024_01_16_s1,25,25
+B: chain length (5 vs 25 kDa),Quantum-kernel SVM,MA25_healed_24h_RT_2024_01_16_sh24hrt,25,25
+B: chain length (5 vs 25 kDa),Quantum-kernel SVM,MA25_healed_1h_75C_2023_12_13_1h75csh,25,5
+B: chain length (5 vs 25 kDa),Quantum-kernel SVM,MA25_unconfirmed_heat120C15min_2024_01_16_heat120c15min,25,25
+B: chain length (5 vs 25 kDa),Quantum-kernel SVM,MI5_pristine_2023_12_06_s1,5,5
+B: chain length (5 vs 25 kDa),Quantum-kernel SVM,MI5_pristine_2023_12_06_s2,5,25
+B: chain length (5 vs 25 kDa),Quantum-kernel SVM,MI25_pristine_2023_12_06_s1,25,5
+B: chain length (5 vs 25 kDa),Quantum-kernel SVM,MI25_pristine_2023_12_06_s2,25,5
+B: chain length (5 vs 25 kDa),Quantum-kernel SVM,MI25_pristine_2023_12_06_s4,25,5
+B: chain length (5 vs 25 kDa),Classical RBF SVM,MA5_unconfirmed_shwb_2023_12_04_shwb,5,5
+B: chain length (5 vs 25 kDa),Classical RBF SVM,MA5_pristine_2023_12_04_s1,5,5
+B: chain length (5 vs 25 kDa),Classical RBF SVM,MA5_pristine_2023_12_04_unnumbered,5,5
+B: chain length (5 vs 25 kDa),Classical RBF SVM,MA5_pristine_2024_01_13_s1,5,25
+B: chain length (5 vs 25 kDa),Classical RBF SVM,MA5_pristine_2023_12_13_unnumbered,5,25
+B: chain length (5 vs 25 kDa),Classical RBF SVM,MA5_pristine_2024_01_16_s2,5,5
+B: chain length (5 vs 25 kDa),Classical RBF SVM,MA5_pristine_2024_01_16_s3,5,5
+B: chain length (5 vs 25 kDa),Classical RBF SVM,MA5_healed_24h_RT_2024_01_16_sh24hrt,5,5
+B: chain length (5 vs 25 kDa),Classical RBF SVM,MA5_healed_1h_75C_2023_12_13_1h75csh,5,25
+B: chain length (5 vs 25 kDa),Classical RBF SVM,MA25_pristine_2024_01_13_s1,25,25
+B: chain length (5 vs 25 kDa),Classical RBF SVM,MA25_pristine_2024_01_13_s1_2nd_export,25,25
+B: chain length (5 vs 25 kDa),Classical RBF SVM,MA25_pristine_2024_01_13_s2,25,25
+B: chain length (5 vs 25 kDa),Classical RBF SVM,MA25_pristine_2024_01_13_s3,25,25
+B: chain length (5 vs 25 kDa),Classical RBF SVM,MA25_pristine_2024_01_16_s1,25,25
+B: chain length (5 vs 25 kDa),Classical RBF SVM,MA25_healed_24h_RT_2024_01_16_sh24hrt,25,25
+B: chain length (5 vs 25 kDa),Classical RBF SVM,MA25_healed_1h_75C_2023_12_13_1h75csh,25,5
+B: chain length (5 vs 25 kDa),Classical RBF SVM,MA25_unconfirmed_heat120C15min_2024_01_16_heat120c15min,25,25
+B: chain length (5 vs 25 kDa),Classical RBF SVM,MI5_pristine_2023_12_06_s1,5,5
+B: chain length (5 vs 25 kDa),Classical RBF SVM,MI5_pristine_2023_12_06_s2,5,25
+B: chain length (5 vs 25 kDa),Classical RBF SVM,MI25_pristine_2023_12_06_s1,25,5
+B: chain length (5 vs 25 kDa),Classical RBF SVM,MI25_pristine_2023_12_06_s2,25,5
+B: chain length (5 vs 25 kDa),Classical RBF SVM,MI25_pristine_2023_12_06_s4,25,5
+B: chain length (5 vs 25 kDa),Logistic regression,MA5_unconfirmed_shwb_2023_12_04_shwb,5,5
+B: chain length (5 vs 25 kDa),Logistic regression,MA5_pristine_2023_12_04_s1,5,5
+B: chain length (5 vs 25 kDa),Logistic regression,MA5_pristine_2023_12_04_unnumbered,5,5
+B: chain length (5 vs 25 kDa),Logistic regression,MA5_pristine_2024_01_13_s1,5,25
+B: chain length (5 vs 25 kDa),Logistic regression,MA5_pristine_2023_12_13_unnumbered,5,5
+B: chain length (5 vs 25 kDa),Logistic regression,MA5_pristine_2024_01_16_s2,5,5
+B: chain length (5 vs 25 kDa),Logistic regression,MA5_pristine_2024_01_16_s3,5,5
+B: chain length (5 vs 25 kDa),Logistic regression,MA5_healed_24h_RT_2024_01_16_sh24hrt,5,5
+B: chain length (5 vs 25 kDa),Logistic regression,MA5_healed_1h_75C_2023_12_13_1h75csh,5,5
+B: chain length (5 vs 25 kDa),Logistic regression,MA25_pristine_2024_01_13_s1,25,25
+B: chain length (5 vs 25 kDa),Logistic regression,MA25_pristine_2024_01_13_s1_2nd_export,25,25
+B: chain length (5 vs 25 kDa),Logistic regression,MA25_pristine_2024_01_13_s2,25,25
+B: chain length (5 vs 25 kDa),Logistic regression,MA25_pristine_2024_01_13_s3,25,25
+B: chain length (5 vs 25 kDa),Logistic regression,MA25_pristine_2024_01_16_s1,25,25
+B: chain length (5 vs 25 kDa),Logistic regression,MA25_healed_24h_RT_2024_01_16_sh24hrt,25,25
+B: chain length (5 vs 25 kDa),Logistic regression,MA25_healed_1h_75C_2023_12_13_1h75csh,25,25
+B: chain length (5 vs 25 kDa),Logistic regression,MA25_unconfirmed_heat120C15min_2024_01_16_heat120c15min,25,25
+B: chain length (5 vs 25 kDa),Logistic regression,MI5_pristine_2023_12_06_s1,5,5
+B: chain length (5 vs 25 kDa),Logistic regression,MI5_pristine_2023_12_06_s2,5,5
+B: chain length (5 vs 25 kDa),Logistic regression,MI25_pristine_2023_12_06_s1,25,5
+B: chain length (5 vs 25 kDa),Logistic regression,MI25_pristine_2023_12_06_s2,25,5
+B: chain length (5 vs 25 kDa),Logistic regression,MI25_pristine_2023_12_06_s4,25,5
+B: chain length (5 vs 25 kDa),Majority class,MA5_unconfirmed_shwb_2023_12_04_shwb,5,25
+B: chain length (5 vs 25 kDa),Majority class,MA5_pristine_2023_12_04_s1,5,25
+B: chain length (5 vs 25 kDa),Majority class,MA5_pristine_2023_12_04_unnumbered,5,25
+B: chain length (5 vs 25 kDa),Majority class,MA5_pristine_2024_01_13_s1,5,25
+B: chain length (5 vs 25 kDa),Majority class,MA5_pristine_2023_12_13_unnumbered,5,25
+B: chain length (5 vs 25 kDa),Majority class,MA5_pristine_2024_01_16_s2,5,25
+B: chain length (5 vs 25 kDa),Majority class,MA5_pristine_2024_01_16_s3,5,25
+B: chain length (5 vs 25 kDa),Majority class,MA5_healed_24h_RT_2024_01_16_sh24hrt,5,25
+B: chain length (5 vs 25 kDa),Majority class,MA5_healed_1h_75C_2023_12_13_1h75csh,5,25
+B: chain length (5 vs 25 kDa),Majority class,MA25_pristine_2024_01_13_s1,25,5
+B: chain length (5 vs 25 kDa),Majority class,MA25_pristine_2024_01_13_s1_2nd_export,25,5
+B: chain length (5 vs 25 kDa),Majority class,MA25_pristine_2024_01_13_s2,25,5
+B: chain length (5 vs 25 kDa),Majority class,MA25_pristine_2024_01_13_s3,25,5
+B: chain length (5 vs 25 kDa),Majority class,MA25_pristine_2024_01_16_s1,25,5
+B: chain length (5 vs 25 kDa),Majority class,MA25_healed_24h_RT_2024_01_16_sh24hrt,25,5
+B: chain length (5 vs 25 kDa),Majority class,MA25_healed_1h_75C_2023_12_13_1h75csh,25,5
+B: chain length (5 vs 25 kDa),Majority class,MA25_unconfirmed_heat120C15min_2024_01_16_heat120c15min,25,5
+B: chain length (5 vs 25 kDa),Majority class,MI5_pristine_2023_12_06_s1,5,25
+B: chain length (5 vs 25 kDa),Majority class,MI5_pristine_2023_12_06_s2,5,25
+B: chain length (5 vs 25 kDa),Majority class,MI25_pristine_2023_12_06_s1,25,5
+B: chain length (5 vs 25 kDa),Majority class,MI25_pristine_2023_12_06_s2,25,5
+B: chain length (5 vs 25 kDa),Majority class,MI25_pristine_2023_12_06_s4,25,5

@@ -1,0 +1,44 @@
+dataset,file,status,detail,output
+FTIR,"PDMS aminopropyl terminated 0,11-0,12% amine.CSV",processed,7469 rows; removed 1 T<=0 edge point(s); 0 points with T>100 % (max 98.25 %); range 400.2-4000.2 cm-1; spacing 0.482 cm-1,APDMS.csv
+FTIR,ma5pdms1.CSV,processed,7469 rows; removed 1 T<=0 edge point(s); 1119 points with T>100 % (max 100.75 %); range 400.2-4000.2 cm-1; spacing 0.482 cm-1,MA5_prepolymer.csv
+FTIR,mi5pdms1.CSV,processed,7469 rows; removed 1 T<=0 edge point(s); 918 points with T>100 % (max 102.35 %); range 400.2-4000.2 cm-1; spacing 0.482 cm-1,MI5_prepolymer.csv
+FTIR,131223 44_TP_MA5.CSV,processed,7469 rows; removed 1 T<=0 edge point(s); 147 points with T>100 % (max 101.17 %); range 400.2-4000.2 cm-1; spacing 0.482 cm-1,MA5_network_0d.csv
+FTIR,0 days ma5.CSV,skipped,byte-identical duplicate of 131223 44_TP_MA5.CSV,
+FTIR,30 days ma5.CSV,processed,7469 rows; removed 1 T<=0 edge point(s); 1748 points with T>100 % (max 101.42 %); range 400.2-4000.2 cm-1; spacing 0.482 cm-1,MA5_network_30d.csv
+FTIR,061223 44_TP_MI5.CSV,processed,7469 rows; removed 1 T<=0 edge point(s); 0 points with T>100 % (max 99.87 %); range 400.2-4000.2 cm-1; spacing 0.482 cm-1,MI5_network_0d.csv
+FTIR,0 days mi5.CSV,skipped,byte-identical duplicate of 061223 44_TP_MI5.CSV,
+FTIR,30 days mi5.CSV,processed,7469 rows; removed 1 T<=0 edge point(s); 192 points with T>100 % (max 101.08 %); range 400.2-4000.2 cm-1; spacing 0.482 cm-1,MI5_network_30d.csv
+Mechanical,041223 44_TP_MA5 100mm min shwb.is_tens_Exports/041223 44_TP_MA5 100mm min shwb_1.csv,processed,"751 rows; sep ';', decimal ','; force resolution 0.10 N; no issues",MA5_unconfirmed_shwb_2023_12_04_shwb.csv
+Mechanical,041223 44_TP_MA5_100mm min s1.is_tens_Exports/041223 42_TP_MA5_100mm min s1_5.csv,processed,"1124 rows; sep ';', decimal ','; force resolution 0.10 N; no issues",MA5_pristine_2023_12_04_s1.csv
+Mechanical,041223 44_TP_MA5_100mm min.is_tens_Exports/041223 44_TP_MA5_100mm min_3.csv,processed,"1261 rows; sep ';', decimal ','; force resolution 0.10 N; no issues",MA5_pristine_2023_12_04_unnumbered.csv
+Mechanical,130124 44_TP_MA5 100mm min s1.is_tens_Exports/130124 44_TP_MA5 100mm min s1_3.csv,processed,"1544 rows; sep ';', decimal ','; force resolution 0.10 N; no issues",MA5_pristine_2024_01_13_s1.csv
+Mechanical,131223 44_TP_MA5 100 mm min.is_tens_Exports/131223 44_TP_MA5 100 mm min_2.csv,processed,"870 rows; sep ';', decimal ','; force resolution 0.10 N; no issues",MA5_pristine_2023_12_13_unnumbered.csv
+Mechanical,160124 44_TP_MA5 100 mm min s2.is_tens_Exports/160124 44_TP_MA5 100 mm min s2_4.csv,processed,"1319 rows; sep ';', decimal ','; force resolution 0.10 N; no issues",MA5_pristine_2024_01_16_s2.csv
+Mechanical,160124 44_TP_MA5 100 mm min s3.is_tens_Exports/160124 44_TP_MA5 100 mm min s3_5.csv,processed,"1424 rows; sep ';', decimal ','; force resolution 0.10 N; no issues",MA5_pristine_2024_01_16_s3.csv
+Mechanical,160124 44_TP_MA5 100 mm min sh24hrt.is_tens_Exports/160124 44_TP_MA5 100 mm min sh24hrt_1.csv,processed,"1023 rows; sep ';', decimal ','; force resolution 0.10 N; no issues",MA5_healed_24h_RT_2024_01_16_sh24hrt.csv
+Mechanical,131223 44_TP_MA5 100 mm min 1h75csh.is_tens_Exports/131223 44_TP_MA5 100 mm min 1h75csh_1.csv,processed,"858 rows; sep ';', decimal ','; force resolution 0.10 N; 2 points with stress < -0.01 MPa (noise near zero load)",MA5_healed_1h_75C_2023_12_13_1h75csh.csv
+Mechanical,130124 44_TP_MA25 100 mm min s1.is_tens_Exports/130124 44_TP_MA25 100 mm min s1_2.csv,processed,"3690 rows; sep ';', decimal ','; force resolution 0.10 N; no issues",MA25_pristine_2024_01_13_s1.csv
+Mechanical,130124 44_TP_MA25 100 mm min s1.is_tens_Exports/130124 44_TP_MA25 100 mm min s1_3.csv,processed,"6464 rows; sep ';', decimal ','; force resolution 0.10 N; no issues",MA25_pristine_2024_01_13_s1_2nd_export.csv
+Mechanical,130124 44_TP_MA25 100mm min s2.is_tens_Exports/130124 44_TP_MA25 100mm min s2_1.csv,processed,"5506 rows; sep ';', decimal ','; force resolution 0.10 N; no issues",MA25_pristine_2024_01_13_s2.csv
+Mechanical,130124 44_TP_MA25 100mm min s3.is_tens_Exports/130124 44_TP_MA25 100mm min s3_2.csv,processed,"4754 rows; sep ';', decimal ','; force resolution 0.10 N; no issues",MA25_pristine_2024_01_13_s3.csv
+Mechanical,160124 44_TP_MA25 100 mm min s1.is_tens_Exports/160124 44_TP_MA25 100 mm min s1_1.csv,processed,"4143 rows; sep ';', decimal ','; force resolution 0.10 N; no issues",MA25_pristine_2024_01_16_s1.csv
+Mechanical,160124 44_TP_MA25 100 mm min sh24hrt.is_tens_Exports/160124 44_TP_MA25 100 mm min sh24hrt_2.csv,processed,"3677 rows; sep ';', decimal ','; force resolution 0.10 N; no issues",MA25_healed_24h_RT_2024_01_16_sh24hrt.csv
+Mechanical,131223 44_TP_MA25 100 mm min 1h75csh.is_tens_Exports/131223 44_TP_MA25 100 mm min 1h75csh_2.csv,processed,"2497 rows; sep ';', decimal ','; force resolution 0.10 N; no issues",MA25_healed_1h_75C_2023_12_13_1h75csh.csv
+Mechanical,160124 44_TP_MA25 100 mm min heat120c15min.is_tens_Exports/160124 44_TP_MA25 100 mm min heat120c15min_1.csv,processed,"2435 rows; sep ';', decimal ','; force resolution 0.10 N; no issues",MA25_unconfirmed_heat120C15min_2024_01_16_heat120c15min.csv
+Mechanical,061223 44_TP_MI5_100mm min s1.is_tens_Exports/061223 44_TP_MI5_100mm min s1_8.csv,processed,"550 rows; sep ';', decimal ','; force resolution 0.10 N; no issues",MI5_pristine_2023_12_06_s1.csv
+Mechanical,061223 44_TP_MI5_100mm min s2.is_tens_Exports/061223 44_TP_MI5_100mm min s2_9.csv,processed,"401 rows; sep ';', decimal ','; force resolution 0.10 N; no issues",MI5_pristine_2023_12_06_s2.csv
+Mechanical,061223 44_TP_MI25_100mm min s1.is_tens_Exports/061223 44_TP_MI25_100mm min s1_1.csv,processed,"937 rows; sep ';', decimal ','; force resolution 0.10 N; no issues",MI25_pristine_2023_12_06_s1.csv
+Mechanical,061223 44_TP_MI25_100mm min s2.is_tens_Exports/061223 44_TP_MI25_100mm min s2_2.csv,processed,"828 rows; sep ';', decimal ','; force resolution 0.10 N; no issues",MI25_pristine_2023_12_06_s2.csv
+Mechanical,061223 44_TP_MI25_100mm min s4.is_tens_Exports/061223 44_TP_MI25_100mm min s4_4.csv,processed,"1017 rows; sep ';', decimal ','; force resolution 0.10 N; no issues",MI25_pristine_2023_12_06_s4.csv
+BDS,061223 44_MI5_TP temp sweep.txt,processed,160 rows; 20 temperatures (-150 to 100 C); 8 frequencies (0.1-1e+06 Hz); Fixed value(s) :  AC Volt  [Vrms]=1.0000e+00; grid complete,MI5_temperature_sweep.csv
+BDS,131223 44_MA25_TP temp sweep.txt,processed,152 rows; 19 temperatures (-150 to 80 C); 8 frequencies (0.1-1e+06 Hz); Fixed value(s) :  AC Volt  [Vrms]=1.0000e+00; grid complete,MA25_temperature_sweep.csv
+BDS,131223 44_MI25_TP temp sweep.txt,processed,152 rows; 19 temperatures (-150 to 80 C); 8 frequencies (0.1-1e+06 Hz); Fixed value(s) :  AC Volt  [Vrms]=1.0000e+00; grid complete,MI25_temperature_sweep.csv
+BDS,131223 44_TP_MA5 temp sweep.txt,processed,152 rows; 19 temperatures (-150 to 80 C); 8 frequencies (0.1-1e+06 Hz); Fixed value(s) :  AC Volt  [Vrms]=1.0000e+00; grid complete,MA5_temperature_sweep.csv
+EBD,EBD weibull.xlsx [MA5],processed,"10 values; workbook Weibull fit {'b': 4.115031337807722, 'h': 72.55029590202155, 'R2': 0.9523978450735473}",ebd_long.csv
+EBD,EBD weibull.xlsx [MA25],processed,"10 values; workbook Weibull fit {'b': 7.302209051788378, 'h': 68.15705154096882, 'R2': 0.9598413555735351}",ebd_long.csv
+EBD,EBD weibull.xlsx [MI5],processed,"10 values; workbook Weibull fit {'b': 3.1205483380346446, 'h': 84.1965604703317, 'R2': 0.8930246517118131}",ebd_long.csv
+EBD,EBD weibull.xlsx [MI25],processed,"10 values; workbook Weibull fit {'b': 5.815313463944162, 'h': 99.77191374069375, 'R2': 0.8952434780358763}",ebd_long.csv
+EBD,EBD weibull.xlsx [24points],skipped,24 values; sheet has no sample label - identity unknown,
+EBD,EBD weibull.xlsx [20points],skipped,20 values; sheet has no sample label - identity unknown,
+EBD,EBD weibull.xlsx [12points],skipped,12 values; sheet has no sample label - identity unknown,
+EBD,EBD weibull.xlsx [10points],skipped,10 values; sheet has no sample label - identity unknown,

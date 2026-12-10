@@ -1,0 +1,5 @@
+measure,task,status,reason
+breakdown,regression,not run,no measured electrical recovery data (Dataset/Electrical_Healing/electrical_healing_measurements.csv is absent); nothing was trained and no data were simulated
+breakdown,classification,not run,no measured electrical recovery data (Dataset/Electrical_Healing/electrical_healing_measurements.csv is absent); nothing was trained and no data were simulated
+resistance,regression,not run,no measured electrical recovery data (Dataset/Electrical_Healing/electrical_healing_measurements.csv is absent); nothing was trained and no data were simulated
+resistance,classification,not run,no measured electrical recovery data (Dataset/Electrical_Healing/electrical_healing_measurements.csv is absent); nothing was trained and no data were simulated

@@ -1,0 +1,7 @@
+var_1,var_2,n,spearman_rho,p_value
+max_stress_MPa,strain_at_break_pct,16,0.429,0.0969
+max_stress_MPa,toughness_MJ_per_m3,16,0.538,0.0315
+max_stress_MPa,secant_modulus_50pct_MPa,15,0.386,0.1556
+strain_at_break_pct,toughness_MJ_per_m3,16,0.976,0.0
+strain_at_break_pct,secant_modulus_50pct_MPa,15,-0.718,0.0026
+toughness_MJ_per_m3,secant_modulus_50pct_MPa,15,-0.632,0.0115

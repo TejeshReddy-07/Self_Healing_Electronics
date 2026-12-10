@@ -1,0 +1,9 @@
+criterion,keyword_hits_in_electrical_files,keyword_hits_anywhere,present,evidence_and_comment
+Electrical resistance measurements,0,0,No,No resistance column or file anywhere in the dataset.
+Electrical conductivity measurements,15,12,Partial,BDS gives AC conductivity sigma' (0.1 Hz-1 MHz) of intact films only.
+Resistance / conductivity before and after damage,0,10,No,"Healing codes (sh24hrt, 1h75csh, shwb) occur only in tensile files; no electrical file refers to a damaged or healed specimen."
+Recovery of an electrical property over time,0,22,No,BDS/EBD files have no time axis; 'time' hits come only from tensile files.
+Repeated damage-and-repair cycles,0,0,No,No cycle data of any kind.
+Dielectric or impedance measurements,15,12,Yes,"Novocontrol BDS temperature sweeps (eps', eps'', tan delta) for MA5, MA25, MI5, MI25."
+Electrical breakdown measurements,2,2,Yes,10 breakdown values per material (kV/mm) on intact films; no repeated breakdown on the same spot.
+Measured electrical-healing file added (Dataset/Electrical_Healing),0,0,No,Not yet; protocol and analysis module are ready (PROTOCOL.md)

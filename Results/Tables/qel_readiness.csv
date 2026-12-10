@@ -1,0 +1,17 @@
+measure,requirement,needed,found,met,applies_to
+breakdown,Healed measurements with a matching pristine reference,>= 30,0,False,both
+breakdown,Distinct specimens (for grouped cross-validation),>= 6,0,False,both
+breakdown,Networks (materials),>= 2,0,False,both
+breakdown,Features that vary,>= 1,0,False,both
+breakdown,Class 'recovered (>= 80 %)': observations,>= 8,0,False,classification
+breakdown,Class 'recovered (>= 80 %)': specimens,>= 3,0,False,classification
+breakdown,Class 'not recovered (< 80 %)': observations,>= 8,0,False,classification
+breakdown,Class 'not recovered (< 80 %)': specimens,>= 3,0,False,classification
+resistance,Healed measurements with a matching pristine reference,>= 30,0,False,both
+resistance,Distinct specimens (for grouped cross-validation),>= 6,0,False,both
+resistance,Networks (materials),>= 2,0,False,both
+resistance,Features that vary,>= 1,0,False,both
+resistance,Class 'recovered (>= 80 %)': observations,>= 8,0,False,classification
+resistance,Class 'recovered (>= 80 %)': specimens,>= 3,0,False,classification
+resistance,Class 'not recovered (< 80 %)': observations,>= 8,0,False,classification
+resistance,Class 'not recovered (< 80 %)': specimens,>= 3,0,False,classification

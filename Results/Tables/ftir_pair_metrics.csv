@@ -1,0 +1,9 @@
+comparison,sample_A,sample_B,pearson_r,rms_difference,max_abs_difference,at_wavenumber_cm1
+MA5 network: 30 d - 0 d,MA5_network_0d,MA5_network_30d,0.99775,0.02371,0.2181,785.4
+MI5 network: 30 d - 0 d,MI5_network_0d,MI5_network_30d,0.99995,0.00507,0.0416,783.9
+Networks (0 d): MA5 - MI5,MI5_network_0d,MA5_network_0d,0.99186,0.04547,0.2892,784.4
+Prepolymers: MA5 - MI5,MI5_prepolymer,MA5_prepolymer,0.99907,0.01704,0.1325,784.9
+MA5: network - prepolymer,MA5_prepolymer,MA5_network_0d,0.98999,0.04951,0.2793,1734.7
+MI5: network - prepolymer,MI5_prepolymer,MI5_network_0d,0.99953,0.01067,0.0837,787.8
+MA5 prepolymer - APDMS,APDMS,MA5_prepolymer,0.9859,0.06463,0.8772,783.5
+MI5 prepolymer - APDMS,APDMS,MI5_prepolymer,0.98414,0.07442,1.0065,783.9

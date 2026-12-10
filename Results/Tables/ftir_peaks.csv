@@ -1,0 +1,68 @@
+sample,wavenumber_cm1,norm_absorbance,prominence,assignment,evidence_level,reference
+APDMS,661.0,0.4027,0.0362,Unassigned,Not assigned,
+APDMS,700.5,0.443,0.1853,Si-C stretch region,Tentative (this work),Launer 1987
+APDMS,788.8,1.9009,1.7016,Si-C stretch / CH3 rocking in Si(CH3)2,Established (literature),Launer 1987
+APDMS,863.5,0.3275,0.1036,Unassigned,Not assigned,
+APDMS,1010.1,1.6723,1.5707,Si-O-Si asymmetric stretch,Established (literature),Launer 1987
+APDMS,1257.4,1.0,0.9658,Si-CH3 symmetric deformation,Established (literature),Launer 1987
+APDMS,1412.1,0.0644,0.0469,CH3 asymmetric deformation of Si-CH3,Established (literature),Launer 1987
+APDMS,2962.2,0.1895,0.1966,C-H asymmetric stretch of Si-CH3,Established (literature),Launer 1987
+MA5_prepolymer,661.0,0.3593,0.0384,Unassigned,Not assigned,
+MA5_prepolymer,700.5,0.4106,0.1937,Si-C stretch region,Tentative (this work),Launer 1987
+MA5_prepolymer,785.9,2.6304,2.4844,Si-C stretch / CH3 rocking in Si(CH3)2,Established (literature),Launer 1987
+MA5_prepolymer,862.0,0.3026,0.0727,Unassigned,Not assigned,
+MA5_prepolymer,1008.6,1.923,1.861,Si-O-Si asymmetric stretch,Established (literature),Launer 1987
+MA5_prepolymer,1257.4,1.0,0.9714,Si-CH3 symmetric deformation,Established (literature),Launer 1987
+MA5_prepolymer,1410.7,0.0684,0.0387,CH3 asymmetric deformation of Si-CH3,Established (literature),Launer 1987
+MA5_prepolymer,1567.9,0.0732,0.0613,"N-H bend (amide, open maleamic acid structure)",Source paper,Ramah et al. 2024
+MA5_prepolymer,1709.1,0.0413,0.0356,C=O stretch (maleimide / maleamic acid amide),Source paper,Ramah et al. 2024
+MA5_prepolymer,2962.2,0.1766,0.1853,C-H asymmetric stretch of Si-CH3,Established (literature),Launer 1987
+MI5_prepolymer,661.0,0.3768,0.043,Unassigned,Not assigned,
+MI5_prepolymer,696.7,0.4807,0.2545,Si-C stretch region,Tentative (this work),Launer 1987
+MI5_prepolymer,785.9,2.7626,2.6206,Si-C stretch / CH3 rocking in Si(CH3)2,Established (literature),Launer 1987
+MI5_prepolymer,864.0,0.3155,0.0931,Unassigned,Not assigned,
+MI5_prepolymer,1008.1,1.984,1.9177,Si-O-Si asymmetric stretch,Established (literature),Launer 1987
+MI5_prepolymer,1257.4,1.0,0.9708,Si-CH3 symmetric deformation,Established (literature),Launer 1987
+MI5_prepolymer,1409.2,0.0711,0.0546,CH3 asymmetric deformation of Si-CH3,Established (literature),Launer 1987
+MI5_prepolymer,1714.0,0.0799,0.0705,C=O stretch (maleimide / maleamic acid amide),Source paper,Ramah et al. 2024
+MI5_prepolymer,2962.2,0.1789,0.1787,C-H asymmetric stretch of Si-CH3,Established (literature),Launer 1987
+MA5_network_0d,661.0,0.4154,0.0355,Unassigned,Not assigned,
+MA5_network_0d,684.6,0.4465,0.2002,Si-C stretch region,Tentative (this work),Launer 1987
+MA5_network_0d,787.3,2.4339,2.2368,Si-C stretch / CH3 rocking in Si(CH3)2,Established (literature),Launer 1987
+MA5_network_0d,864.0,0.3474,0.0839,Unassigned,Not assigned,
+MA5_network_0d,1009.1,1.9168,1.7986,Si-O-Si asymmetric stretch,Established (literature),Launer 1987
+MA5_network_0d,1257.4,1.0,0.8455,Si-CH3 symmetric deformation,Established (literature),Launer 1987
+MA5_network_0d,1354.8,0.0992,0.0422,Unassigned,Not assigned,
+MA5_network_0d,1411.2,0.1172,0.0674,CH3 asymmetric deformation of Si-CH3,Established (literature),Launer 1987
+MA5_network_0d,1734.2,0.2832,0.264,C=O stretch after thiol-Michael addition (network),Source paper,Ramah et al. 2024
+MA5_network_0d,2962.2,0.1804,0.1853,C-H asymmetric stretch of Si-CH3,Established (literature),Launer 1987
+MA5_network_30d,661.0,0.4087,0.0384,Unassigned,Not assigned,
+MA5_network_30d,685.1,0.4445,0.2011,Si-C stretch region,Tentative (this work),Launer 1987
+MA5_network_30d,786.8,2.6464,2.4579,Si-C stretch / CH3 rocking in Si(CH3)2,Established (literature),Launer 1987
+MA5_network_30d,863.5,0.3326,0.0863,Unassigned,Not assigned,
+MA5_network_30d,1009.1,1.9736,1.8747,Si-O-Si asymmetric stretch,Established (literature),Launer 1987
+MA5_network_30d,1078.5,0.9205,0.0322,Si-O-Si asymmetric stretch,Established (literature),Launer 1987
+MA5_network_30d,1257.4,1.0,0.9027,Si-CH3 symmetric deformation,Established (literature),Launer 1987
+MA5_network_30d,1411.2,0.0952,0.0578,CH3 asymmetric deformation of Si-CH3,Established (literature),Launer 1987
+MA5_network_30d,1735.2,0.1577,0.141,C=O stretch after thiol-Michael addition (network),Source paper,Ramah et al. 2024
+MA5_network_30d,2962.2,0.1779,0.1887,C-H asymmetric stretch of Si-CH3,Established (literature),Launer 1987
+MI5_network_0d,661.0,0.3901,0.0422,Unassigned,Not assigned,
+MI5_network_0d,697.2,0.4301,0.2062,Si-C stretch region,Tentative (this work),Launer 1987
+MI5_network_0d,785.4,2.6854,2.5249,Si-C stretch / CH3 rocking in Si(CH3)2,Established (literature),Launer 1987
+MI5_network_0d,863.5,0.3001,0.0848,Unassigned,Not assigned,
+MI5_network_0d,1008.6,1.989,1.9214,Si-O-Si asymmetric stretch,Established (literature),Launer 1987
+MI5_network_0d,1078.0,0.8766,0.031,Si-O-Si asymmetric stretch,Established (literature),Launer 1987
+MI5_network_0d,1257.4,1.0,0.9606,Si-CH3 symmetric deformation,Established (literature),Launer 1987
+MI5_network_0d,1411.2,0.0678,0.0518,CH3 asymmetric deformation of Si-CH3,Established (literature),Launer 1987
+MI5_network_0d,1711.5,0.0455,0.0391,C=O stretch (maleimide / maleamic acid amide),Source paper,Ramah et al. 2024
+MI5_network_0d,2962.2,0.1759,0.185,C-H asymmetric stretch of Si-CH3,Established (literature),Launer 1987
+MI5_network_30d,661.0,0.3921,0.0418,Unassigned,Not assigned,
+MI5_network_30d,697.6,0.4311,0.203,Si-C stretch region,Tentative (this work),Launer 1987
+MI5_network_30d,785.9,2.6476,2.4827,Si-C stretch / CH3 rocking in Si(CH3)2,Established (literature),Launer 1987
+MI5_network_30d,864.0,0.3029,0.0844,Unassigned,Not assigned,
+MI5_network_30d,1008.6,1.9715,1.8991,Si-O-Si asymmetric stretch,Established (literature),Launer 1987
+MI5_network_30d,1078.0,0.8809,0.0321,Si-O-Si asymmetric stretch,Established (literature),Launer 1987
+MI5_network_30d,1257.4,1.0,0.9534,Si-CH3 symmetric deformation,Established (literature),Launer 1987
+MI5_network_30d,1411.2,0.0735,0.0523,CH3 asymmetric deformation of Si-CH3,Established (literature),Launer 1987
+MI5_network_30d,1738.5,0.0547,0.0437,C=O stretch after thiol-Michael addition (network),Source paper,Ramah et al. 2024
+MI5_network_30d,2962.2,0.1802,0.1853,C-H asymmetric stretch of Si-CH3,Established (literature),Launer 1987

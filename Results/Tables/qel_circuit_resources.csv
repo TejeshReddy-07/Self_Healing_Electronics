@@ -1,0 +1,2 @@
+qubits,reps,parameters,feature_map_depth,feature_map_cx,kernel_circuit_depth,kernel_circuit_cx,shots_for_pm0p01
+5,2,5,24,16,45,30,2500

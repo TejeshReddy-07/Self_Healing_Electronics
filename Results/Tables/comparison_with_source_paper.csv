@@ -1,0 +1,7 @@
+quantity,source_paper,this_reanalysis
+EBD MA5 (kV/mm),65 ± 16,66.2 ± 16.3
+EBD MI5 (kV/mm),77 ± 27,76.3 ± 26.3
+EBD MA25 (kV/mm),64 ± 9,64.3 ± 9.4
+EBD MI25 (kV/mm),93 ± 16,93.3 ± 15.6
+"Healing efficiency MA5, 24 h RT (%)",85,"stress 91.6, strain 70.8, toughness 69.3 (vs same-date pristine)"
+"Healing efficiency MA25, 24 h RT (%)",85,"stress 81.8, strain 88.8, toughness 77.1 (vs same-date pristine)"

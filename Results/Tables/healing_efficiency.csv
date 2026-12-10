@@ -1,0 +1,13 @@
+sample_id,material,condition,reference,n_reference,ratio_max_stress_MPa_pct,ratio_strain_at_break_pct_pct,ratio_toughness_MJ_per_m3_pct,note
+MA5_unconfirmed_shwb_2023_12_04_shwb,MA5,unconfirmed_shwb,all pristine of same material,6,83.8,67.3,56.4,"ratio only - condition unconfirmed, not a healing efficiency"
+MA5_unconfirmed_shwb_2023_12_04_shwb,MA5,unconfirmed_shwb,same-date pristine,2,66.1,71.2,47.6,"ratio only - condition unconfirmed, not a healing efficiency"
+MA5_healed_24h_RT_2024_01_16_sh24hrt,MA5,healed_24h_RT,all pristine of same material,6,113.4,82.6,94.8,healing efficiency (n=1 healed test)
+MA5_healed_24h_RT_2024_01_16_sh24hrt,MA5,healed_24h_RT,same-date pristine,2,91.6,70.8,69.3,healing efficiency (n=1 healed test)
+MA5_healed_1h_75C_2023_12_13_1h75csh,MA5,healed_1h_75C,all pristine of same material,6,61.5,68.5,43.3,healing efficiency (n=1 healed test)
+MA5_healed_1h_75C_2023_12_13_1h75csh,MA5,healed_1h_75C,same-date pristine,1,117.5,101.1,112.0,healing efficiency (n=1 healed test)
+MA25_healed_24h_RT_2024_01_16_sh24hrt,MA25,healed_24h_RT,all pristine of same material,5,100.3,79.9,84.3,healing efficiency (n=1 healed test)
+MA25_healed_24h_RT_2024_01_16_sh24hrt,MA25,healed_24h_RT,same-date pristine,1,81.8,88.8,77.1,healing efficiency (n=1 healed test)
+MA25_healed_1h_75C_2023_12_13_1h75csh,MA25,healed_1h_75C,all pristine of same material,5,36.1,51.2,21.4,healing efficiency (n=1 healed test)
+MA25_healed_1h_75C_2023_12_13_1h75csh,MA25,healed_1h_75C,same-date pristine,0,,,,no pristine test on this date
+MA25_unconfirmed_heat120C15min_2024_01_16_heat120c15min,MA25,unconfirmed_heat120C15min,all pristine of same material,5,77.8,55.9,48.5,"ratio only - condition unconfirmed, not a healing efficiency"
+MA25_unconfirmed_heat120C15min_2024_01_16_heat120c15min,MA25,unconfirmed_heat120C15min,same-date pristine,1,63.5,62.1,44.4,"ratio only - condition unconfirmed, not a healing efficiency"

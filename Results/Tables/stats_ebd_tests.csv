@@ -1,0 +1,6 @@
+test,group_A,group_B,statistic,p_value,hedges_g,p_holm
+Kruskal-Wallis (4 materials),all,,10.32243,0.01602,,
+Mann-Whitney U (exact),MA5,MI5,46.0,0.79594,-0.4426,1.0
+Mann-Whitney U (exact),MA25,MI25,8.0,0.00073,-2.16426,0.0029
+Mann-Whitney U (exact),MA5,MA25,57.0,0.63053,0.14196,1.0
+Mann-Whitney U (exact),MI5,MI25,30.0,0.14314,-0.75357,0.42942

@@ -1,0 +1,60 @@
+material,metric,sample_id,test_date,value,modified_z,outlier
+MA5,Max. tensile stress (MPa),MA5_pristine_2023_12_04_s1,2023-12-04,0.6285,0.13,False
+MA5,Max. tensile stress (MPa),MA5_pristine_2023_12_04_unnumbered,2023-12-04,0.669,0.79,False
+MA5,Max. tensile stress (MPa),MA5_pristine_2024_01_13_s1,2024-01-13,0.2396,-6.23,True
+MA5,Max. tensile stress (MPa),MA5_pristine_2023_12_13_unnumbered,2023-12-13,0.2679,-5.77,True
+MA5,Max. tensile stress (MPa),MA5_pristine_2024_01_16_s2,2024-01-16,0.6552,0.56,False
+MA5,Max. tensile stress (MPa),MA5_pristine_2024_01_16_s3,2024-01-16,0.6132,-0.13,False
+MA5,Strain at break (%),MA5_pristine_2023_12_04_s1,2023-12-04,124.57,-0.74,False
+MA5,Strain at break (%),MA5_pristine_2023_12_04_unnumbered,2023-12-04,135.28,-0.31,False
+MA5,Strain at break (%),MA5_pristine_2024_01_13_s1,2024-01-13,150.55,0.31,False
+MA5,Strain at break (%),MA5_pristine_2023_12_13_unnumbered,2023-12-13,93.09,-2.02,False
+MA5,Strain at break (%),MA5_pristine_2024_01_16_s2,2024-01-16,162.6,0.8,False
+MA5,Strain at break (%),MA5_pristine_2024_01_16_s3,2024-01-16,157.9,0.61,False
+MA5,"Toughness, area to break (MJ m^-3)",MA5_pristine_2023_12_04_s1,2023-12-04,0.4392,-0.27,False
+MA5,"Toughness, area to break (MJ m^-3)",MA5_pristine_2023_12_04_unnumbered,2023-12-04,0.4973,0.27,False
+MA5,"Toughness, area to break (MJ m^-3)",MA5_pristine_2024_01_13_s1,2024-01-13,0.2001,-2.5,False
+MA5,"Toughness, area to break (MJ m^-3)",MA5_pristine_2023_12_13_unnumbered,2023-12-13,0.1528,-2.94,False
+MA5,"Toughness, area to break (MJ m^-3)",MA5_pristine_2024_01_16_s2,2024-01-16,0.5503,0.76,False
+MA5,"Toughness, area to break (MJ m^-3)",MA5_pristine_2024_01_16_s3,2024-01-16,0.5309,0.58,False
+MA5,Secant modulus at 50 % (MPa),MA5_pristine_2023_12_04_s1,2023-12-04,0.6366,0.87,False
+MA5,Secant modulus at 50 % (MPa),MA5_pristine_2023_12_04_unnumbered,2023-12-04,0.62,0.78,False
+MA5,Secant modulus at 50 % (MPa),MA5_pristine_2024_01_13_s1,2024-01-13,0.2089,-1.55,False
+MA5,Secant modulus at 50 % (MPa),MA5_pristine_2023_12_13_unnumbered,2023-12-13,0.382,-0.57,False
+MA5,Secant modulus at 50 % (MPa),MA5_pristine_2024_01_16_s2,2024-01-16,0.4721,-0.06,False
+MA5,Secant modulus at 50 % (MPa),MA5_pristine_2024_01_16_s3,2024-01-16,0.4928,0.06,False
+MA5,Young's modulus 2-10 % (MPa),MA5_pristine_2023_12_04_s1,2023-12-04,1.0522,0.67,False
+MA5,Young's modulus 2-10 % (MPa),MA5_pristine_2023_12_04_unnumbered,2023-12-04,1.0099,0.0,False
+MA5,Young's modulus 2-10 % (MPa),MA5_pristine_2023_12_13_unnumbered,2023-12-13,0.5725,-6.97,True
+MA25,Max. tensile stress (MPa),MA25_pristine_2024_01_13_s1,2024-01-13,0.4731,0.0,False
+MA25,Max. tensile stress (MPa),MA25_pristine_2024_01_13_s1_2nd_export,2024-01-13,0.3212,-1.13,False
+MA25,Max. tensile stress (MPa),MA25_pristine_2024_01_13_s2,2024-01-13,0.5639,0.67,False
+MA25,Max. tensile stress (MPa),MA25_pristine_2024_01_13_s3,2024-01-13,0.4284,-0.33,False
+MA25,Max. tensile stress (MPa),MA25_pristine_2024_01_16_s1,2024-01-16,0.5804,0.8,False
+MA25,Strain at break (%),MA25_pristine_2024_01_13_s1,2024-01-13,372.43,-1.66,False
+MA25,Strain at break (%),MA25_pristine_2024_01_13_s1_2nd_export,2024-01-13,570.01,0.23,False
+MA25,Strain at break (%),MA25_pristine_2024_01_13_s2,2024-01-13,679.52,1.28,False
+MA25,Strain at break (%),MA25_pristine_2024_01_13_s3,2024-01-13,546.32,0.0,False
+MA25,Strain at break (%),MA25_pristine_2024_01_16_s1,2024-01-16,475.87,-0.67,False
+MA25,"Toughness, area to break (MJ m^-3)",MA25_pristine_2024_01_13_s1,2024-01-13,0.9118,-0.84,False
+MA25,"Toughness, area to break (MJ m^-3)",MA25_pristine_2024_01_13_s1_2nd_export,2024-01-13,0.9659,-0.67,False
+MA25,"Toughness, area to break (MJ m^-3)",MA25_pristine_2024_01_13_s2,2024-01-13,1.8217,1.94,False
+MA25,"Toughness, area to break (MJ m^-3)",MA25_pristine_2024_01_13_s3,2024-01-13,1.1863,0.0,False
+MA25,"Toughness, area to break (MJ m^-3)",MA25_pristine_2024_01_16_s1,2024-01-16,1.3668,0.55,False
+MA25,Secant modulus at 50 % (MPa),MA25_pristine_2024_01_13_s1,2024-01-13,0.2009,2.23,False
+MA25,Secant modulus at 50 % (MPa),MA25_pristine_2024_01_13_s1_2nd_export,2024-01-13,0.1196,-0.67,False
+MA25,Secant modulus at 50 % (MPa),MA25_pristine_2024_01_13_s2,2024-01-13,0.1385,0.0,False
+MA25,Secant modulus at 50 % (MPa),MA25_pristine_2024_01_13_s3,2024-01-13,0.1305,-0.29,False
+MA25,Secant modulus at 50 % (MPa),MA25_pristine_2024_01_16_s1,2024-01-16,0.2011,2.23,False
+MI25,Max. tensile stress (MPa),MI25_pristine_2023_12_06_s1,2023-12-06,0.2867,0.67,False
+MI25,Max. tensile stress (MPa),MI25_pristine_2023_12_06_s2,2023-12-06,0.2819,-2.56,False
+MI25,Max. tensile stress (MPa),MI25_pristine_2023_12_06_s4,2023-12-06,0.2857,0.0,False
+MI25,Strain at break (%),MI25_pristine_2023_12_06_s1,2023-12-06,115.44,0.0,False
+MI25,Strain at break (%),MI25_pristine_2023_12_06_s2,2023-12-06,110.01,-3.27,False
+MI25,Strain at break (%),MI25_pristine_2023_12_06_s4,2023-12-06,116.56,0.67,False
+MI25,"Toughness, area to break (MJ m^-3)",MI25_pristine_2023_12_06_s1,2023-12-06,0.1788,0.67,False
+MI25,"Toughness, area to break (MJ m^-3)",MI25_pristine_2023_12_06_s2,2023-12-06,0.1682,-1.07,False
+MI25,"Toughness, area to break (MJ m^-3)",MI25_pristine_2023_12_06_s4,2023-12-06,0.1747,0.0,False
+MI25,Secant modulus at 50 % (MPa),MI25_pristine_2023_12_06_s1,2023-12-06,0.2905,0.0,False
+MI25,Secant modulus at 50 % (MPa),MI25_pristine_2023_12_06_s2,2023-12-06,0.2929,0.67,False
+MI25,Secant modulus at 50 % (MPa),MI25_pristine_2023_12_06_s4,2023-12-06,0.2733,-4.83,True

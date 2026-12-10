@@ -1,0 +1,10 @@
+file,sample_id,material,form,age_days,duplicate_of,basis,note
+"PDMS aminopropyl terminated 0,11-0,12% amine.CSV",APDMS,APDMS,precursor,,,filename,Commercial aminopropyl-terminated PDMS starting material
+ma5pdms1.CSV,MA5_prepolymer,MA5,prepolymer,,,filename matches NMR prepolymer folder MA5PDMS1; source paper Fig. 1a compares MA5 and MI5 prepolymers,Prepolymer identity inferred from naming
+mi5pdms1.CSV,MI5_prepolymer,MI5,prepolymer,,,filename matches NMR prepolymer folder MI5PDMS1; carbonyl peak at ~1714 cm-1 matches paper's MI5 prepolymer band,Prepolymer identity inferred from naming
+131223 44_TP_MA5.CSV,MA5_network_0d,MA5,network,0,,'TP' test-piece network; byte-identical to '0 days ma5.CSV',Canonical 0-day MA5 network file
+0 days ma5.CSV,MA5_network_0d,MA5,network,0,131223 44_TP_MA5.CSV,SHA-256 identical,Duplicate - excluded from analysis (kept in Original)
+30 days ma5.CSV,MA5_network_30d,MA5,network,30,,filename,
+061223 44_TP_MI5.CSV,MI5_network_0d,MI5,network,0,,'TP' test-piece network; byte-identical to '0 days mi5.CSV',Canonical 0-day MI5 network file
+0 days mi5.CSV,MI5_network_0d,MI5,network,0,061223 44_TP_MI5.CSV,SHA-256 identical,Duplicate - excluded from analysis (kept in Original)
+30 days mi5.CSV,MI5_network_30d,MI5,network,30,,filename,
